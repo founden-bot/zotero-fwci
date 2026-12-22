@@ -445,7 +445,7 @@ var FwciPlugin = (() => {
     const t = T();
     const columns = [
       { dataKey: "fwci", label: t.fwci, width: "64", defaultIn: ["default"], read: (r) => both(L.sortable(r.f), L.fwciText(r.f)) },
-      { dataKey: "percentile", label: t.percentile, width: "84", read: (r) => both(L.sortable(r.p == null ? null : r.p * 100), r.p == null ? "" : r.t ? t.top(r.t) : t.percent(Math.floor(r.p * 100))) },
+      { dataKey: "percentile", label: t.percentile, width: "112", read: (r) => both(L.sortable(r.p == null ? null : r.p * 100), r.p == null ? "" : r.t ? t.top(r.t) : t.percent(Math.floor(r.p * 100))) },
       { dataKey: "citations", label: t.citations, width: "74", read: (r) => both(L.sortable(r.c), r.c == null ? "" : L.grouped(r.c)) },
     ];
     for (const { read, ...column } of columns) {

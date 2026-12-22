@@ -4,6 +4,8 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 
 [Download](https://github.com/founden-bot/zotero-fwci/releases/latest/download/zotero-fwci.xpi) · [Plugin page](https://frontierresearch.co/tools/zotero-fwci) · [中文说明](#中文)
 
+![A Zotero library with FWCI, citation percentile and citations columns](docs/library.png)
+
 ## What it shows
 
 - **FWCI.** Citations against those expected for papers of the same field, type and year. 1.00 is what is expected, 2.00 is twice that. A raw count cannot tell a well cited mathematics paper from an ordinary oncology one; this can.
@@ -11,6 +13,8 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 - **Citations**, as OpenAlex counts them.
 - **Citation impact panel**, when you open a paper: how many of its citing papers share no author with it, a notice if it was retracted, and the published version of a preprint.
 - **Save Impact Table (CSV)**, in the right-click menu: the figures of the papers you selected, for a review, a CV or a grant application.
+
+<img src="docs/panel.png" width="320" alt="The Citation impact panel: a retraction notice, FWCI, percentile, citations and citations by others">
 
 ## Install
 
@@ -45,6 +49,8 @@ MIT licence. Made by [Frontier](https://frontierresearch.co). Not affiliated wit
 ## 中文
 
 在 Zotero 文献列表中直接显示每篇论文的 **FWCI（领域加权引用影响力）**、**引用百分位** 和 **被引次数**，点击表头即可排序。免费开源，支持 Zotero 9、10、11，界面为中文。
+
+![按 FWCI 排序的 Zotero 文献库](docs/library-zh.png)
 
 - **FWCI**：论文被引次数与同领域、同类型、同年份论文预期被引的比值。1.00 为预期水平，2.00 为两倍。
 - **引用百分位**：在上述同类论文中的位置，并标出前 1% 与前 10%。
