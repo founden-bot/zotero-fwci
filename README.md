@@ -24,6 +24,8 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 
 It updates itself through Zotero.
 
+On Zotero 10, use 10.0.7 or later. Versions 10.0.0 to 10.0.6 had [a fault of their own](https://forums.zotero.org/discussion/134185/sync-stuck-at-waiting-for-other-operations-to-finish) that could keep sync waiting when any plugin adds a column. **Help > Check for Updates** in Zotero brings the newest.
+
 ## What it reads and what it sends
 
 - A paper needs a DOI, an arXiv number or a PubMed ID, in its own field, its URL or Extra. arXiv papers and other preprints work.
@@ -57,7 +59,7 @@ MIT licence. Made by [Frontier](https://frontierresearch.co). Not affiliated wit
 - **引用影响力面板**：选中论文后，查看施引论文中有多少篇与本文没有共同作者（他引），以及撤稿提示和预印本的正式发表版本。
 - **保存影响力表格（CSV）**：右键所选论文即可导出，用于评审、简历或基金申请。
 
-**安装**：下载 `zotero-fwci.xpi`（Firefox 请右键“链接另存为”），在 Zotero 中打开 **工具 > 插件**，把文件拖入窗口。FWCI 列会立即出现；另外两列请右键表头勾选。
+**安装**：下载 `zotero-fwci.xpi`（Firefox 请右键“链接另存为”），在 Zotero 中打开 **工具 > 插件**，把文件拖入窗口。FWCI 列会立即出现；另外两列请右键表头勾选。使用 Zotero 10 时请更新到 10.0.7 或更高版本：10.0.0 至 10.0.6 存在 Zotero 自身的问题，任何添加列的插件都可能使同步一直等待。
 
 **数据与隐私**：数据来自非营利科研索引 OpenAlex，由您的 Zotero 直接读取，发送的只有论文的 DOI、arXiv 编号或 PubMed ID。标题、笔记和文件不会离开您的电脑，插件也不会改动任何条目。Zotero 只向 frontierresearch.co 查询插件是否有新版本。
 
