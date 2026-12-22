@@ -1,0 +1,12 @@
+frontier-fwci-header =
+    .label = 引用影响力
+frontier-fwci-sidenav =
+    .tooltiptext = 引用影响力
+frontier-fwci-export =
+    .label = 保存影响力表格（CSV）…
+frontier-fwci-settings-auto =
+    .label = 读取整个文献库的数据
+frontier-fwci-settings-auto-word = 关闭后，只在选中论文时读取。
+frontier-fwci-settings-key = OpenAlex 密钥（可选）
+frontier-fwci-settings-key-word = 同一网络的用户共享每日免费额度，约可读取 80,000 篇论文。校园网用户较多时，可在 openalex.org 免费申请自己的密钥，额度为其十倍。
+frontier-fwci-settings-sent = 离开您电脑的内容：论文的 DOI、arXiv 编号或 PubMed ID，发送给非营利的科研索引 OpenAlex。标题、笔记和文件不会发送。frontierresearch.co 不会收到任何文献库信息：Zotero 只向它查询插件是否有新版本，点击链接时才会打开其页面。

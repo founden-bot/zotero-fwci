@@ -1,0 +1,58 @@
+# FWCI for Zotero, by Frontier
+
+See the **field-weighted citation impact (FWCI)**, the **citation percentile** and the **citations** of every paper in your Zotero library, as columns you can sort. Free, open source, for Zotero 9, 10 and 11.
+
+[Download](https://github.com/founden-bot/zotero-fwci/releases/latest/download/zotero-fwci.xpi) · [Plugin page](https://frontierresearch.co/tools/zotero-fwci) · [中文说明](#中文)
+
+## What it shows
+
+- **FWCI.** Citations against those expected for papers of the same field, type and year. 1.00 is what is expected, 2.00 is twice that. A raw count cannot tell a well cited mathematics paper from an ordinary oncology one; this can.
+- **Citation percentile.** Where the paper stands among those same papers, with "Top 1%" and "Top 10%" marked.
+- **Citations**, as OpenAlex counts them.
+- **Citation impact panel**, when you open a paper: how many of its citing papers share no author with it, a notice if it was retracted, and the published version of a preprint.
+- **Save Impact Table (CSV)**, in the right-click menu: the figures of the papers you selected, for a review, a CV or a grant application.
+
+## Install
+
+1. Download `zotero-fwci.xpi`. In Firefox, right-click the link and choose **Save Link As**.
+2. In Zotero, open **Tools > Plugins**, and drag the file onto that window.
+3. The FWCI column appears at once. For the other two, right-click the column headers and tick **Citation percentile** and **Citations**.
+
+It updates itself through Zotero.
+
+## What it reads and what it sends
+
+- A paper needs a DOI, an arXiv number or a PubMed ID, in its own field, its URL or Extra. arXiv papers and other preprints work.
+- Your Zotero asks [OpenAlex](https://openalex.org), a nonprofit index of research, directly. What leaves your computer is those identifiers. Titles, notes, files and tags never do. Frontier gets nothing about your library: Zotero only asks frontierresearch.co for a newer version of the plugin, and a page there opens when you click its link.
+- **Your items are never changed.** The figures live in one file in your Zotero data folder (`frontier-fwci.json`) and are read again after 30 days. Remove the plugin and your library is as it was.
+- OpenAlex gives each network a free daily allowance, enough for about 80,000 papers. On a busy campus network, put a free OpenAlex key of your own in **Settings > FWCI** for ten times that.
+
+These figures are OpenAlex's. Scopus and SciVal calculate an FWCI from their own index, so theirs differ.
+
+## Build and test
+
+```sh
+sh build.sh              # packs addon/ into dist/zotero-fwci.xpi
+node --test test/*.mjs   # identifiers, sorting, refusals and a spent allowance
+```
+
+No dependencies and no bundler: what is in `addon/` is what runs.
+
+Found a paper with a wrong or missing figure? [Open an issue](https://github.com/founden-bot/zotero-fwci/issues) with its DOI, or write to hello@frontierresearch.co.
+
+MIT licence. Made by [Frontier](https://frontierresearch.co). Not affiliated with Zotero or OpenAlex.
+
+## 中文
+
+在 Zotero 文献列表中直接显示每篇论文的 **FWCI（领域加权引用影响力）**、**引用百分位** 和 **被引次数**，点击表头即可排序。免费开源，支持 Zotero 9、10、11，界面为中文。
+
+- **FWCI**：论文被引次数与同领域、同类型、同年份论文预期被引的比值。1.00 为预期水平，2.00 为两倍。
+- **引用百分位**：在上述同类论文中的位置，并标出前 1% 与前 10%。
+- **引用影响力面板**：选中论文后，查看施引论文中有多少篇与本文没有共同作者（他引），以及撤稿提示和预印本的正式发表版本。
+- **保存影响力表格（CSV）**：右键所选论文即可导出，用于评审、简历或基金申请。
+
+**安装**：下载 `zotero-fwci.xpi`（Firefox 请右键“链接另存为”），在 Zotero 中打开 **工具 > 插件**，把文件拖入窗口。FWCI 列会立即出现；另外两列请右键表头勾选。
+
+**数据与隐私**：数据来自非营利科研索引 OpenAlex，由您的 Zotero 直接读取，发送的只有论文的 DOI、arXiv 编号或 PubMed ID。标题、笔记和文件不会离开您的电脑，插件也不会改动任何条目。Zotero 只向 frontierresearch.co 查询插件是否有新版本。
+
+说明页：[frontierresearch.co/tools/zotero-fwci/zh](https://frontierresearch.co/tools/zotero-fwci/zh)

@@ -1,0 +1,15 @@
+.ffw { font-size: inherit; line-height: 1.4; padding: 2px 8px 6px; color: var(--fill-primary); }
+.ffw p { margin: 0; }
+.ffw-row { padding: 6px 0; border-bottom: 1px solid var(--fill-quinary); }
+.ffw-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.ffw-label { color: var(--fill-secondary); }
+.ffw-value { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ffw-lead .ffw-value { font-size: 1.6em; line-height: 1.15; }
+.ffw-word { color: var(--fill-secondary); overflow-wrap: anywhere; }
+.ffw > .ffw-word { padding: 6px 0; }
+.ffw-alert { padding: 6px 0; font-weight: 600; color: var(--accent-red); }
+.ffw-next { display: grid; gap: 5px; padding-top: 8px; }
+.ffw-link { color: var(--accent-blue); text-decoration: none; cursor: pointer; }
+.ffw-link:hover { text-decoration: underline; }
+.ffw-strong { font-weight: 600; }
+.ffw-source { color: var(--fill-tertiary); font-size: 0.9em; }

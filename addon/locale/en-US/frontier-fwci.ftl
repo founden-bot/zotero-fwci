@@ -1,0 +1,12 @@
+frontier-fwci-header =
+    .label = Citation impact
+frontier-fwci-sidenav =
+    .tooltiptext = Citation impact
+frontier-fwci-export =
+    .label = Save Impact Table (CSV)…
+frontier-fwci-settings-auto =
+    .label = Read figures for my whole library
+frontier-fwci-settings-auto-word = Off: a paper is read only when you select it.
+frontier-fwci-settings-key = OpenAlex key (optional)
+frontier-fwci-settings-key-word = Everyone on one network shares a free daily allowance, enough for about 80,000 papers. On a busy campus network, a free key of your own from openalex.org gives you ten times that.
+frontier-fwci-settings-sent = What leaves your computer: the DOI, arXiv number or PubMed ID of your papers, sent to OpenAlex, a nonprofit index of research. Titles, notes and files never do. frontierresearch.co gets nothing about your library: Zotero only asks it for a newer version of this plugin, and a page there opens when you click its link.
