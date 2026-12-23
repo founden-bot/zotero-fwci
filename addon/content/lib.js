@@ -129,6 +129,14 @@ var FwciLib = (() => {
   const fwciText = (f) => (f == null ? "" : f >= 100 ? String(Math.round(f)) : f.toFixed(2));
   const grouped = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 
+  /** The hour the allowance is back, on the reader's own clock ("14:20", or "Thu 14:20" when that is another day). */
+  const hourOf = (ms, locale, now = Date.now()) => {
+    const at = new Date(ms);
+    const how = { hour: "2-digit", minute: "2-digit" };
+    if (at.toDateString() !== new Date(now).toDateString()) how.weekday = "short";
+    try { return at.toLocaleString(locale || undefined, how); } catch (e) { return at.toLocaleString(undefined, how); }
+  };
+
   /** A published version of an item saved as a preprint: the DOI OpenAlex now files the same work under. */
   const publishedAs = (key, record) => {
     if (!record || !record.d || !key.startsWith("doi:")) return null;
@@ -146,7 +154,7 @@ var FwciLib = (() => {
 
   return {
     BATCH, KEEP_DAYS, cleanDoi, identify, batchable, batches, batchAddress, singleAddress, countAddress, figures, match,
-    today, stale, sortable, fwciText, grouped, publishedAs, csv, tail,
+    today, stale, sortable, fwciText, grouped, hourOf, publishedAs, csv, tail,
   };
 })();
 if (typeof module !== "undefined") module.exports = FwciLib;

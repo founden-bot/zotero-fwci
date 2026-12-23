@@ -44,3 +44,11 @@ test("a preprint since published names its published DOI, a journal DOI never do
 test("a table cell never runs as a formula", () => {
   assert.equal(L.csv([["=1+1", "-5", "-x", 'a "b", c', null]]), '\ufeff\'=1+1,-5,\'-x,"a ""b"", c",\r\n');
 });
+
+test("the hour the allowance is back is on the reader's clock, with the day when it is another one", () => {
+  const now = new Date(2026, 11, 23, 9, 0).getTime();
+  assert.equal(L.hourOf(new Date(2026, 11, 23, 14, 20).getTime(), "en-GB", now), "14:20");
+  assert.match(L.hourOf(new Date(2026, 11, 24, 8, 5).getTime(), "en-GB", now), /^Thu.* 08:05$/);
+  assert.match(L.hourOf(new Date(2026, 11, 24, 8, 5).getTime(), "zh-CN", now), /周四.*08:05/);
+  assert.match(L.hourOf(new Date(2026, 11, 23, 14, 20).getTime(), "not a locale", now), /20/);
+});

@@ -26,7 +26,7 @@ var FwciPlugin = (() => {
       published: "Published version:",
       reading: "Reading...", none: "No figures for this item: it needs a DOI, an arXiv number or a PubMed ID that OpenAlex knows.",
       offline: "OpenAlex could not be read just now. Select the item again to retry.",
-      spent: "OpenAlex's free daily allowance for your network is used up. Reading goes on after midnight UTC, or now with your own free key (Settings, FWCI).",
+      spent: (at) => `OpenAlex's free daily allowance for your network is used up. Reading goes on by itself after ${at}, or now with your own free key (Settings, FWCI).`,
       full: "Full check of this paper", fullWord: "corrections and notices, and how it compares",
       alert: "Email me when it is cited", authors: "Its authors' records",
       yours: "Your paper? See who cites your work",
@@ -48,7 +48,7 @@ var FwciPlugin = (() => {
       published: "正式发表版本：",
       reading: "正在读取……", none: "该条目没有数据：需要 OpenAlex 收录的 DOI、arXiv 编号或 PubMed ID。",
       offline: "暂时无法读取 OpenAlex，请重新选中该条目再试。",
-      spent: "您所在网络今天的 OpenAlex 免费额度已用完。将在 UTC 零点后继续读取；也可在“设置 > FWCI”填写自己的免费密钥后立即继续。",
+      spent: (at) => `您所在网络今天的 OpenAlex 免费额度已用完。将在 ${at} 后自动继续读取；也可在“设置 > FWCI”填写自己的免费密钥后立即继续。`,
       full: "查看这篇论文的完整检查", fullWord: "更正与撤稿通知，以及对比数据",
       alert: "有新引用时邮件通知我", authors: "作者的学术记录",
       yours: "这是您的论文？查看谁在引用您的研究",
@@ -73,7 +73,7 @@ var FwciPlugin = (() => {
   let timer = null;
   let saveTimer = null;
   let paintTimer = null;
-  /** Until when (ms) OpenAlex's allowance is spent. */
+  /** Until when (ms) OpenAlex's allowance is spent: it comes back 24 hours after its first use, at no fixed hour. */
   let spentUntil = 0;
   let failedAt = 0;
   let observer = null;
@@ -341,7 +341,7 @@ var FwciPlugin = (() => {
     const t = T();
     const box = el(doc, "div", "ffw");
     if (!record) {
-      box.append(el(doc, "p", "ffw-word", state === "reading" ? t.reading : state === "spent" ? t.spent : state === "offline" ? t.offline : t.none));
+      box.append(el(doc, "p", "ffw-word", state === "reading" ? t.reading : state === "spent" ? t.spent(L.hourOf(spentUntil, Zotero.locale)) : state === "offline" ? t.offline : t.none));
       body.replaceChildren(box);
       return;
     }
