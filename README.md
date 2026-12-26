@@ -16,6 +16,14 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 
 <img src="docs/panel.png" width="320" alt="The Citation impact panel: a retraction notice, FWCI, percentile, citations and citations by others">
 
+## When the papers are yours
+
+From the Citation impact panel, you can jump straight to Frontier's verification tools with no account required upfront:
+
+- [Grant, tenure & EB-1A citation dossier](https://frontierresearch.co/grant-impact): co-author-excluded independent citations, subfield percentiles, and Word (.docx) + CSV publication tables for NIH, NSF, ERC, or USCIS filings ($49 once).
+- [BibTeX & retraction checker](https://frontierresearch.co/check/bibtex): check an exported `.bib` file against Crossref, dblp, arXiv, OpenAlex, and Retraction Watch.
+- [Lab & grant team plans](https://frontierresearch.co/subscriptions): annual multi-seat plans ($590-$1,190/yr, 5 seats, 10 to 30 dossiers) with instant Stripe PDF tax invoices.
+
 ## Install
 
 1. Download `zotero-fwci.xpi`. In Firefox, right-click the link and choose **Save Link As**.
