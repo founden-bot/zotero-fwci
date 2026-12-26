@@ -30,6 +30,9 @@ var FwciPlugin = (() => {
       full: "Full check of this paper", fullWord: "corrections and notices, and how it compares",
       alert: "Email me when it is cited", authors: "Its authors' records",
       yours: "Your paper? See who cites your work",
+      dossier: "Grant, tenure & EB-1A citation dossier",
+      bibtex: "Check a .bib file for errors & retractions",
+      plans: "Lab & team annual plans",
       exportTitle: "Save the impact table", exportEmpty: "None of the selected items has a DOI, an arXiv number or a PubMed ID.",
       head: ["Title", "Authors", "Year", "Journal", "DOI", "Citations", "FWCI", "Citation percentile", "Top 1% or 10%", "Citing papers sharing no author", "Citing papers", "Retracted"],
       colon: ": ", source: "Figures: OpenAlex",
@@ -52,6 +55,9 @@ var FwciPlugin = (() => {
       full: "查看这篇论文的完整检查", fullWord: "更正与撤稿通知，以及对比数据",
       alert: "有新引用时邮件通知我", authors: "作者的学术记录",
       yours: "这是您的论文？查看谁在引用您的研究",
+      dossier: "基金、职称与 EB-1A / NIW 引用报告",
+      bibtex: "核查 .bib 参考文献与撤稿",
+      plans: "实验室与团队年度套餐",
       exportTitle: "保存影响力表格", exportEmpty: "所选条目均没有 DOI、arXiv 编号或 PubMed ID。",
       head: ["标题", "作者", "年份", "期刊", "DOI", "被引次数", "FWCI", "引用百分位", "前 1% 或前 10%", "他引（无共同作者的施引论文）", "施引论文", "已撤稿"],
       colon: "：", source: "数据来源：OpenAlex",
@@ -376,9 +382,18 @@ var FwciPlugin = (() => {
       });
       next.append(p);
     }
+    const isZh = String(Zotero.locale || "").toLowerCase().startsWith("zh");
     const yours = el(doc, "p", "ffw-word");
-    yours.append(anchor(doc, t.yours, link("/check/citations", "own-record")));
-    next.append(yours, el(doc, "p", "ffw-source", t.source));
+    yours.append(anchor(doc, t.yours, link(isZh ? "/check/citations/zh" : "/check/citations", "own-record")));
+    const dossier = el(doc, "p", "ffw-word");
+    dossier.append(
+      anchor(doc, t.dossier, link(isZh ? "/eb1a-niw-citations/zh" : "/grant-impact", "dossier")),
+      " · ",
+      anchor(doc, t.plans, link("/subscriptions", "plans")),
+    );
+    const bibtex = el(doc, "p", "ffw-word");
+    bibtex.append(anchor(doc, t.bibtex, link(isZh ? "/check/bibtex/zh" : "/check/bibtex", "bibtex")));
+    next.append(yours, dossier, bibtex, el(doc, "p", "ffw-source", t.source));
     box.append(next);
     body.replaceChildren(box);
   }
