@@ -1,5 +1,8 @@
 # FWCI for Zotero, by Frontier
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25647917.svg)](https://doi.org/10.5281/zenodo.25647917)
+
+
 See the **field-weighted citation impact (FWCI)**, the **citation percentile** and the **citations** of every paper in your Zotero library, as columns you can sort. Free, open source, for Zotero 9, 10 and 11.
 
 [Download](https://github.com/founden-bot/zotero-fwci/releases/latest/download/zotero-fwci.xpi) · [Plugin page](https://frontierresearch.co/tools/zotero-fwci) · [中文说明](#中文)
