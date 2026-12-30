@@ -7,6 +7,8 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 
 [Download](https://github.com/founden-bot/zotero-fwci/releases/latest/download/zotero-fwci.xpi) · [Plugin page](https://frontierresearch.co/tools/zotero-fwci) · [中文说明](#中文)
 
+**Running a systematic review?** [Try the five-record exercise](docs/review-screen). Learn to tell a retracted article from its replacement and attach an erratum to the right report. Includes a Zotero RIS file, a printable teaching key and a reusable decision log.
+
 ![A Zotero library with FWCI, citation percentile and citations columns](docs/library.png)
 
 ## What it shows
@@ -61,6 +63,8 @@ Found a paper with a wrong or missing figure? [Open an issue](https://github.com
 MIT licence. Made by [Frontier](https://frontierresearch.co). Not affiliated with Zotero or OpenAlex.
 
 ## 中文
+
+**在做系统综述？** [用五条真实文献记录练习核对撤稿、更正和重新发表的版本](docs/review-screen)。英文练习附有可导入 Zotero 的 RIS 文件、参考答案和筛选记录表。
 
 在 Zotero 文献列表中直接显示每篇论文的 **FWCI（领域加权引用影响力）**、**引用百分位** 和 **被引次数**，点击表头即可排序。免费开源，支持 Zotero 9、10、11，界面为中文。
 
