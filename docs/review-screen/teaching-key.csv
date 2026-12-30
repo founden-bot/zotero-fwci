@@ -1,0 +1,6 @@
+﻿Study ID,Report ID,Article DOI or PMID,Version and year,Check date (UTC),Records checked,Finding,Notice DOI or PMID,Related report,Field to verify,Effect on extraction,Decision and reason,Reviewer,Recheck date
+PREDIMED,A,10.1056/NEJMoa1200303,2013,2026-12-30,"PubMed, Crossref and OpenAlex",Retracted,10.1056/NEJMc1806491,10.1056/NEJMoa1800389,Participant allocation and version,,Hold this version. Assess the replacement under the protocol.,,
+PREDIMED,B,10.1056/NEJMoa1800389,2018,2026-12-30,"PubMed, Crossref and OpenAlex",Corrected and republished,10.1056/NEJMc1806491,10.1056/NEJMoa1200303,Revised analysis and populations,,Link A and B. Use only one eligible estimate for the same outcome and time point.,,
+PREDIMED,C,10.1002/ejhf.750,2017,2026-12-30,"PubMed, Crossref and OpenAlex",Corrected,10.1002/ejhf.1346,10.1002/ejhf.1346,Allocation and revised analysis,,Read D and compare the estimates with the extraction form.,,
+PREDIMED,D,10.1002/ejhf.1346,2019,2026-12-30,"PubMed, Crossref and OpenAlex",Erratum,10.1002/ejhf.1346,10.1002/ejhf.750,Correction to report C,,Attach to C. No independent study or participant count.,,
+PREDIMED,E,10.1001/jama.2013.280618,2014,2026-12-30,"PubMed, Crossref and OpenAlex",Corrected,10.1001/jama.2018.16553,,Protocol deviations and revised table,,Check the revised table and document any change in extraction.,,
