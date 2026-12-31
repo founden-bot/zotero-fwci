@@ -23,9 +23,13 @@ See the **field-weighted citation impact (FWCI)**, the **citation percentile** a
 
 ## When the papers are yours
 
+**For a promotion or tenure review**, export the papers from your last dossier as BibTeX or RIS. [Open the citation comparison](https://frontierresearch.co/tenure-dossier?utm_source=zotero-fwci&utm_medium=repository&utm_campaign=promotion-review) and choose your author record. Check the DOI matches before changing the list. Use the same records for both periods, and count a source that cites two of them only once.
+
+**Try it in Zotero.** [Save this pair of BibTeX records](docs/promotion-review/versions.bib) and import the file into a separate collection. Both are by Strickland and Mourou, with the same title and year. Compare the DOI, volume and pages. One is a corrected printing. Removing either record before checking the citing papers can hide citations. [See the worked comparison](https://github.com/founden-bot/cvcitations/blob/main/docs/promotion-review.md) and how to report a gain for one title when the overall count falls.
+
 From the Citation impact panel, you can jump straight to Frontier's verification tools with no account required upfront:
 
-- [Grant, tenure & EB-1A citation dossier](https://frontierresearch.co/grant-impact?utm_source=zotero-fwci&utm_medium=readme&utm_campaign=jan2027-partner-unlock): co-author-excluded independent citations, subfield percentiles, and Word (.docx) + CSV publication tables for NIH, NSF, ERC, or USCIS filings ($49 once).
+- [Grant impact dossier](https://frontierresearch.co/grant-impact?utm_source=zotero-fwci&utm_medium=readme&utm_campaign=jan2027-partner-unlock): co-author-excluded independent citations, subfield percentiles, and Word (.docx) + CSV publication tables for NIH, NSF or ERC applications ($49 once).
 - [BibTeX & retraction checker](https://frontierresearch.co/check/bibtex?utm_source=zotero-fwci&utm_medium=readme&utm_campaign=jan2027-partner-unlock): check an exported `.bib` file against Crossref, dblp, arXiv, OpenAlex, and Retraction Watch.
 - [Lab & grant team plans](https://frontierresearch.co/subscriptions?utm_source=zotero-fwci&utm_medium=readme&utm_campaign=jan2027-partner-unlock): annual multi-seat plans ($590-$1,190/yr, 5 seats, 10 to 30 dossiers) with instant Stripe PDF tax invoices.
 - **Zotero community discount (`ZOTERO30`):** 30% off [Frontier Pro Annual](https://buy.stripe.com/dRmcN60zj4OFg7P2Ky67S0o?prefilled_promo_code=ZOTERO30&client_reference_id=zotero-fwci) ($190/yr to $133/yr), [Citation Evidence Report](https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=ZOTERO30&client_reference_id=zotero-fwci) ($49 to $34.30), or [Complete USCIS & Tenure Bundle](https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q?prefilled_promo_code=ZOTERO30&client_reference_id=zotero-fwci) ($149 to $104.30; report credits valid 12 months).
