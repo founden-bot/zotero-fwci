@@ -32,6 +32,17 @@ C has a correction. D is the erratum for C, even though its title repeats C's ti
 
 </details>
 
+## An extra case for the next search update
+
+Outside the five trial records, [check this water scarcity paper](https://frontierresearch.co/check/retracted?q=10.1016%2Fj.scitotenv.2024.176944&utm_source=github&utm_medium=tutorial&utm_campaign=review-screen&via=review-tutorial). Is there a separate notice to import? Compare [PubMed 39414047](https://pubmed.ncbi.nlm.nih.gov/39414047/) with the [Crossref record](https://api.crossref.org/works/10.1016/j.scitotenv.2024.176944).
+
+<details>
+<summary>What to enter in the log</summary>
+
+Record **withdrawn**, using the publisher’s wording. The update in Crossref uses the category “retraction” and points back to the same DOI. Keep one row for that version, record the withdrawal, and hold it out of extraction. Check for a replacement separately. The label alone tells you nothing about misconduct.
+
+</details>
+
 ## Use it at each update
 
 - In Zotero, select the candidate reports, right-click and choose **Export Items… → RIS**. Leave notes and attachments out. In PubMed, use **Send to → Citation Manager** for an NBIB file. Keep the unmodified export with the search date.
