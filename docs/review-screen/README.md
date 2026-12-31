@@ -2,7 +2,9 @@
 
 **A ten-minute systematic review exercise for research librarians and review teams.** Five publications from PREDIMED are on the shortlist. How many different studies do they represent? Which version should the team assess, and what needs another look before data extraction?
 
-[Print the two-page exercise and teaching key](before-inclusion.pdf) · [Download the Zotero practice file](https://raw.githubusercontent.com/founden-bot/zotero-fwci/main/docs/review-screen/practice.ris) · [Get the blank decision log](https://raw.githubusercontent.com/founden-bot/zotero-fwci/main/docs/review-screen/decision-log.csv)
+**[Download the workshop (ZIP)](https://raw.githubusercontent.com/founden-bot/zotero-fwci/main/docs/review-screen/review-workshop.zip)** to get the exercise, teaching key, Zotero file and both spreadsheets together. Unzip it before importing the RIS file.
+
+[Preview the handout](before-inclusion.pdf) · [View the Zotero file](practice.ris) · [View the blank decision log](decision-log.csv)
 
 ## First pass
 
@@ -26,14 +28,14 @@
 
 C has a correction. D is the erratum for C, even though its title repeats C's title. Attach it to C, check how the authors handled allocation and review the revised analysis. E is a separate outcome report from the same trial. On 30 December 2026 its PubMed record linked to `10.1001/jama.2018.16553` (PMID 30398615), while Crossref did not list that correction. Compare the revised table and methods against the extraction form. Records may change.
 
-[Download the worked example](https://raw.githubusercontent.com/founden-bot/zotero-fwci/main/docs/review-screen/teaching-key.csv). The reviewer, final extraction and recheck fields are intentionally open for the team.
+[View the worked example](teaching-key.csv). The reviewer, final extraction and recheck fields are intentionally open for the team.
 
 </details>
 
 ## Use it at each update
 
 - In Zotero, select the candidate reports, right-click and choose **Export Items… → RIS**. Leave notes and attachments out. In PubMed, use **Send to → Citation Manager** for an NBIB file. Keep the unmodified export with the search date.
-- Check every report by DOI or PubMed ID. The [free checker](https://frontierresearch.co/check/retracted?utm_source=github&utm_medium=tutorial&utm_campaign=review-screen&via=review-tutorial) reads Crossref, OpenAlex and PubMed via Europe PMC. Use **Review list** for an export of up to 100 rows or **One paper** for individual checks. For a manual check, start in PubMed, follow the linked corrections and retractions, and check the journal's current version. Include reports without identifiers in manual review.
+- Check every report by DOI or PubMed ID. The [free checker](https://frontierresearch.co/check/retracted?utm_source=github&utm_medium=tutorial&utm_campaign=review-screen&via=review-tutorial) reads Crossref, OpenAlex and PubMed via Europe PMC. For a single report, paste an identifier. Where **Review list** is available, import up to 100 rows and save the dated CSV. If your export is longer, divide it into sets and keep the original row numbers in your own log. For a manual check, start in PubMed, follow the linked corrections and retractions, and check the journal's current version. Include reports without identifiers in manual review.
 - Record the date, sources, notice identifier, exact version, affected field, reviewer, decision, reason and next check. Hold withdrawn or retracted versions, compare corrected data with the original extraction, and refer concerns and conflicting or missing records to the review team. Check each notice at the publisher. A lookup alone cannot determine eligibility.
 - Repeat on **previously included reports as well as new candidates** before finalizing the review and when updating the search. Keep a separate dated log for each pass. Compare by report ID and reopen affected decisions. A record without a flag today can acquire one later.
 
